@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "usaspending": {
+      "command": "/absolute/path/to/usaspending-mcp/.venv/bin/python",
+      "args": ["/absolute/path/to/usaspending-mcp/usaspending_mcp.py"]
+    }
+  }
+}
